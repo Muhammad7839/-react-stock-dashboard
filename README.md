@@ -48,4 +48,4 @@ npm run dev
 
 ## Live Demo
 
-Live demo link coming soon.
+https://muhammad7839.github.io/-react-stock-dashboard/
